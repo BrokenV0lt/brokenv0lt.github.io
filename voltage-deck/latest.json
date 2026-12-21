@@ -1,6 +1,6 @@
 {
- "version": "1.6.0",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.6.0.exe",
- "sha256": "e3b8dfcad13b64f835361d019f33c6e1c5e64bba9c35523fddfe616f289e5ce3",
- "notes": "Voltage Deck 1.6.0\n- Tidier Settings: six tabs instead of nine. Appearance now covers colors and the app icon. System covers your deck, updates, backups, help and version history\n- New guided Set up deck screen: plug in, CircuitPython, firmware, done. It moves along by itself as the deck changes\n- One status bar at the top for the deck, OBS and updates. Click a part to jump to it\n- Automatic daily backups of your keys and profiles to Documents\\Voltage Deck\\Backups (newest 14 kept). Restore one from Settings \u2192 System \u2192 Backups\n- The app's own themed messages replace the old plain Windows pop-ups\n- Fix: Restore could accept any JSON file as a backup and wipe your setup. Backups are now checked properly and size-limited\n- Fix: confirming a pop-up that opened another window could close the new window straight away\n- Restoring a backup keeps this PC's OBS password and board choice"
+ "version": "1.7.0",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.0.exe",
+ "sha256": "e0bdf91f96ac94213c67f2a7fa81063e7f511ece4058f8e3e484c4ecbdad50da",
+ "notes": "Voltage Deck 1.7.0\n- A calmer new look: the Voltage bolt on an app-icon tile, one accent color, soft panels with no outlines, bigger keys and more room\n- Light, Tinted dark and Tinted light modes. Tinted washes the whole app in a shade of your color way. Match Windows can switch light and dark for you\n- The app follows Windows' text size (Accessibility \u2192 Text size)\n- Icons on keys: pick from 28 in the key editor\n- Right-click a key to copy, paste, swap, copy it to another key, test or clear it. Or drag one key onto another to swap them\n- Undo takes back your last saved change, a swap, a paste or a clear (up to 30 steps)\n- Tray pop-up: click the tray icon to see the open page's keys and press one without opening the app. Right-click the icon for the menu\n- Profile, page and other buttons moved into \u00b7\u00b7\u00b7 menus. Everything is still there"
 }
