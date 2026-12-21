@@ -1,6 +1,6 @@
 {
- "version": "1.7.0",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.0.exe",
- "sha256": "e0bdf91f96ac94213c67f2a7fa81063e7f511ece4058f8e3e484c4ecbdad50da",
- "notes": "Voltage Deck 1.7.0\n- A calmer new look: the Voltage bolt on an app-icon tile, one accent color, soft panels with no outlines, bigger keys and more room\n- Light, Tinted dark and Tinted light modes. Tinted washes the whole app in a shade of your color way. Match Windows can switch light and dark for you\n- The app follows Windows' text size (Accessibility \u2192 Text size)\n- Icons on keys: pick from 28 in the key editor\n- Right-click a key to copy, paste, swap, copy it to another key, test or clear it. Or drag one key onto another to swap them\n- Undo takes back your last saved change, a swap, a paste or a clear (up to 30 steps)\n- Tray pop-up: click the tray icon to see the open page's keys and press one without opening the app. Right-click the icon for the menu\n- Profile, page and other buttons moved into \u00b7\u00b7\u00b7 menus. Everything is still there"
+ "version": "1.7.1",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.1.exe",
+ "sha256": "3669bbaa5438fcc659d1a2a3cd9010ec901edf5054f06bcd98ffc74331cb83c2",
+ "notes": "Voltage Deck 1.7.1\n- Fix: the key editor showed only some of your saved custom colors. All of them show again, next to the 24 built-in colors"
 }

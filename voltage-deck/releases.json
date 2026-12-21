@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.7.1",
+  "date": "2026-12-21",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.1.exe",
+  "sha256": "3669bbaa5438fcc659d1a2a3cd9010ec901edf5054f06bcd98ffc74331cb83c2",
+  "notes": [
+   "Fix: the key editor showed only some of your saved custom colors. All of them show again, next to the 24 built-in colors"
+  ]
+ },
+ {
   "version": "1.7.0",
   "date": "2026-12-21",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.0.exe",
