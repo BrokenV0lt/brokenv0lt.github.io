@@ -1,6 +1,6 @@
 {
- "version": "1.4.0",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.4.0.exe",
- "sha256": "bb043431a26f9b3ba72e70b2e2d4fd3431b722a17e18c935fef04712934df210",
- "notes": "Voltage Deck 1.4.0\n- Recognizes the board inside your deck: Raspberry Pi Pico and Pico 2 (micro-USB), popular USB-C Pico boards, and the upcoming Voltage Pico\n- The top of the app shows which board is connected, e.g. \"Deck connected \u00b7 Pico 2\"\n- Settings > Deck > Board shows the chip, USB connector and CircuitPython version. For a USB-C clone running the regular Pico software, pick it under \"This board is\" and the app remembers that board\n- Blank boards: plug one in holding BOOTSEL and the app offers to install CircuitPython for the right chip\n- Firmware works on boards without a plain status LED\n- Fix: a note in Settings > App icon was cut off"
+ "version": "1.5.0",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.5.0.exe",
+ "sha256": "11729131f81844814c32b80bf4944788d3050b25cc18ba2b92804fa4746ccc20",
+ "notes": "Voltage Deck 1.5.0\n- The deck no longer pops up as a drive when you plug it in or start your PC. It's a plain keyboard named \"Voltage Deck\" in Windows Settings, with the usual plug-in sound\n- To show the deck's drive (for updates), hold K1, the top-left key, while plugging it in\n- Existing decks: click \"Set up deck\" once to switch over. The deck restarts by itself and the drive disappears\n- The app finds the deck by its USB name, and remembers which board is inside while the drive is hidden\n- Security: text read from a board's files is length-limited and filtered before it's shown or saved"
 }

@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.5.0",
+  "date": "2026-12-21",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.5.0.exe",
+  "sha256": "11729131f81844814c32b80bf4944788d3050b25cc18ba2b92804fa4746ccc20",
+  "notes": [
+   "The deck no longer pops up as a drive when you plug it in or start your PC. It's a plain keyboard named \"Voltage Deck\" in Windows Settings, with the usual plug-in sound",
+   "To show the deck's drive (for updates), hold K1, the top-left key, while plugging it in",
+   "Existing decks: click \"Set up deck\" once to switch over. The deck restarts by itself and the drive disappears",
+   "The app finds the deck by its USB name, and remembers which board is inside while the drive is hidden",
+   "Security: text read from a board's files is length-limited and filtered before it's shown or saved"
+  ]
+ },
+ {
   "version": "1.4.0",
   "date": "2026-12-21",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.4.0.exe",
