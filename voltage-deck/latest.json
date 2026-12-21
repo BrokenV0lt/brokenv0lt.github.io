@@ -1,6 +1,6 @@
 {
- "version": "1.7.2",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.2.exe",
- "sha256": "77667d5b7385af1b4cfe40c588b67e219f1bd6f62f3632c3d517d4427aff10f2",
- "notes": "Voltage Deck 1.7.2\n- Custom wallpaper: Settings \u2192 Appearance \u2192 Wallpaper. Pick any JPEG, PNG or GIF; the app keeps its own copy\n- Fit (Fill, Fit, Center, Tile), Dim the picture, and see-through panels that softly blur the picture behind them\n- Match colors sets your main and highlight colors from the picture"
+ "version": "1.7.3",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.3.exe",
+ "sha256": "73573c2f8a0d7187ec3dcead77aa9ee440a96194e6abfecc6063e48e87246a07",
+ "notes": "Voltage Deck 1.7.3\n- Security: a damaged or hostile profiles file could crash the app on Import. Imports are now checked and repaired first, and limited to 8 MB\n- Fix: Undo could put keys back on the wrong page after you deleted a profile or page\n- Fix: a settings file with no usable profiles reset all your settings; now only the profiles are rebuilt\n- Fix: importing past the 50-profile limit dropped profiles without saying so\n- Memory from a removed wallpaper is released"
 }

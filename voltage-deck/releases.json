@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.7.3",
+  "date": "2026-12-21",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.3.exe",
+  "sha256": "73573c2f8a0d7187ec3dcead77aa9ee440a96194e6abfecc6063e48e87246a07",
+  "notes": [
+   "Security: a damaged or hostile profiles file could crash the app on Import. Imports are now checked and repaired first, and limited to 8 MB",
+   "Fix: Undo could put keys back on the wrong page after you deleted a profile or page",
+   "Fix: a settings file with no usable profiles reset all your settings; now only the profiles are rebuilt",
+   "Fix: importing past the 50-profile limit dropped profiles without saying so",
+   "Memory from a removed wallpaper is released"
+  ]
+ },
+ {
   "version": "1.7.2",
   "date": "2026-12-21",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.2.exe",
