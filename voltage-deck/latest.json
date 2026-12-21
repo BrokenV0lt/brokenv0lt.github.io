@@ -1,0 +1,6 @@
+{
+  "version": "1.2.1",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.2.1.exe",
+  "sha256": "63f270d819b0057e1650ddb1a4639349c26c6140d297348db5f4c6c69c8e48a8",
+  "notes": "Voltage Deck 1.2.1\n- Installs like a normal app: a \"Voltage Deck\" shortcut on the desktop and Start menu, and an entry in Settings > Apps\n- Switch pages from the taskbar: right-click the taskbar icon, or click the tray icon by the clock\n- Settings > Shortcuts: set your own keys for next/previous page, page 1-8 and show/hide\n- New settings gear icon\n- Security: updates are checksum-verified from trusted addresses only, the OBS password is encrypted, website keys only open web links\n- Fixes: first click in pop-ups could be ignored, recording shortcuts with Ctrl/Alt/Shift"
+}

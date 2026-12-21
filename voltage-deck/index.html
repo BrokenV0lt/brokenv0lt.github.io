@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voltage Deck</title>
+<style>body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:#08090c;color:#f2f2f2;display:grid;place-items:center;min-height:100vh}
+main{max-width:560px;padding:32px}h1{font-family:Bahnschrift,"Segoe UI",sans-serif;letter-spacing:.04em;margin:0 0 8px}h1 span{color:#ffc21a}
+p{color:#b9bec9;line-height:1.55}a.btn{display:inline-block;margin-top:12px;background:#ffc21a;color:#111;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none}
+small{display:block;margin-top:18px;color:#7d8494}</style></head>
+<body><main><h1><span>⚡</span> VOLTAGE DECK</h1>
+<p>The control app for the 12-key Voltage Deck. Download it, double-click it, and it installs itself with a "Voltage Deck" shortcut on your desktop. It updates itself when new versions come out.</p>
+<a class="btn" id="dl" href="Voltage-Deck-1.2.1.exe">Download for Windows</a>
+<small id="ver">Version 1.2.1 · Windows 10/11 · If Windows says "protected your PC", click More info → Run anyway.</small>
+<script>fetch("latest.json").then(r=>r.json()).then(j=>{dl.href=j.url;ver.firstChild.nodeValue="Version "+j.version+" · Windows 10/11 · If Windows says \u201cprotected your PC\u201d, click More info \u2192 Run anyway."}).catch(()=>{})</script>
+</main></body></html>
