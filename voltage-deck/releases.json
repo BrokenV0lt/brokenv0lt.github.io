@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.7.2",
+  "date": "2026-12-21",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.2.exe",
+  "sha256": "77667d5b7385af1b4cfe40c588b67e219f1bd6f62f3632c3d517d4427aff10f2",
+  "notes": [
+   "Custom wallpaper: Settings \u2192 Appearance \u2192 Wallpaper. Pick any JPEG, PNG or GIF; the app keeps its own copy",
+   "Fit (Fill, Fit, Center, Tile), Dim the picture, and see-through panels that softly blur the picture behind them",
+   "Match colors sets your main and highlight colors from the picture"
+  ]
+ },
+ {
   "version": "1.7.1",
   "date": "2026-12-21",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.1.exe",

@@ -1,6 +1,6 @@
 {
- "version": "1.7.1",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.1.exe",
- "sha256": "3669bbaa5438fcc659d1a2a3cd9010ec901edf5054f06bcd98ffc74331cb83c2",
- "notes": "Voltage Deck 1.7.1\n- Fix: the key editor showed only some of your saved custom colors. All of them show again, next to the 24 built-in colors"
+ "version": "1.7.2",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.2.exe",
+ "sha256": "77667d5b7385af1b4cfe40c588b67e219f1bd6f62f3632c3d517d4427aff10f2",
+ "notes": "Voltage Deck 1.7.2\n- Custom wallpaper: Settings \u2192 Appearance \u2192 Wallpaper. Pick any JPEG, PNG or GIF; the app keeps its own copy\n- Fit (Fill, Fit, Center, Tile), Dim the picture, and see-through panels that softly blur the picture behind them\n- Match colors sets your main and highlight colors from the picture"
 }
