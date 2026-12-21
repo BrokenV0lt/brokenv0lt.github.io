@@ -1,6 +1,6 @@
 {
- "version": "1.5.0",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.5.0.exe",
- "sha256": "11729131f81844814c32b80bf4944788d3050b25cc18ba2b92804fa4746ccc20",
- "notes": "Voltage Deck 1.5.0\n- The deck no longer pops up as a drive when you plug it in or start your PC. It's a plain keyboard named \"Voltage Deck\" in Windows Settings, with the usual plug-in sound\n- To show the deck's drive (for updates), hold K1, the top-left key, while plugging it in\n- Existing decks: click \"Set up deck\" once to switch over. The deck restarts by itself and the drive disappears\n- The app finds the deck by its USB name, and remembers which board is inside while the drive is hidden\n- Security: text read from a board's files is length-limited and filtered before it's shown or saved"
+ "version": "1.5.1",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.5.1.exe",
+ "sha256": "6657df5d3a67d1b38df410327a8b827e7e15cf2ccbec406262fc5b94d87cbdec",
+ "notes": "Voltage Deck 1.5.1\n- New System tab in Settings: deck and board details (name, chip, connector, CircuitPython, serial), app details and the full version history\n- The top bar just says \"Deck connected\" now; the board name lives in Settings \u2192 System\n- Board choice (\"This board is\") moved to the System tab"
 }

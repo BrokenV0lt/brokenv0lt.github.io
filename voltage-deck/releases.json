@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.5.1",
+  "date": "2026-12-21",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.5.1.exe",
+  "sha256": "6657df5d3a67d1b38df410327a8b827e7e15cf2ccbec406262fc5b94d87cbdec",
+  "notes": [
+   "New System tab in Settings: deck and board details (name, chip, connector, CircuitPython, serial), app details and the full version history",
+   "The top bar just says \"Deck connected\" now; the board name lives in Settings \u2192 System",
+   "Board choice (\"This board is\") moved to the System tab"
+  ]
+ },
+ {
   "version": "1.5.0",
   "date": "2026-12-21",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.5.0.exe",
