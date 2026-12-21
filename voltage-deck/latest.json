@@ -1,6 +1,6 @@
 {
- "version": "1.5.1",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.5.1.exe",
- "sha256": "6657df5d3a67d1b38df410327a8b827e7e15cf2ccbec406262fc5b94d87cbdec",
- "notes": "Voltage Deck 1.5.1\n- New System tab in Settings: deck and board details (name, chip, connector, CircuitPython, serial), app details and the full version history\n- The top bar just says \"Deck connected\" now; the board name lives in Settings \u2192 System\n- Board choice (\"This board is\") moved to the System tab"
+ "version": "1.6.0",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.6.0.exe",
+ "sha256": "e3b8dfcad13b64f835361d019f33c6e1c5e64bba9c35523fddfe616f289e5ce3",
+ "notes": "Voltage Deck 1.6.0\n- Tidier Settings: six tabs instead of nine. Appearance now covers colors and the app icon. System covers your deck, updates, backups, help and version history\n- New guided Set up deck screen: plug in, CircuitPython, firmware, done. It moves along by itself as the deck changes\n- One status bar at the top for the deck, OBS and updates. Click a part to jump to it\n- Automatic daily backups of your keys and profiles to Documents\\Voltage Deck\\Backups (newest 14 kept). Restore one from Settings \u2192 System \u2192 Backups\n- The app's own themed messages replace the old plain Windows pop-ups\n- Fix: Restore could accept any JSON file as a backup and wipe your setup. Backups are now checked properly and size-limited\n- Fix: confirming a pop-up that opened another window could close the new window straight away\n- Restoring a backup keeps this PC's OBS password and board choice"
 }

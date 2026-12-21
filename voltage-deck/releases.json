@@ -1,5 +1,21 @@
 [
  {
+  "version": "1.6.0",
+  "date": "2026-12-21",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.6.0.exe",
+  "sha256": "e3b8dfcad13b64f835361d019f33c6e1c5e64bba9c35523fddfe616f289e5ce3",
+  "notes": [
+   "Tidier Settings: six tabs instead of nine. Appearance now covers colors and the app icon. System covers your deck, updates, backups, help and version history",
+   "New guided Set up deck screen: plug in, CircuitPython, firmware, done. It moves along by itself as the deck changes",
+   "One status bar at the top for the deck, OBS and updates. Click a part to jump to it",
+   "Automatic daily backups of your keys and profiles to Documents\\Voltage Deck\\Backups (newest 14 kept). Restore one from Settings \u2192 System \u2192 Backups",
+   "The app's own themed messages replace the old plain Windows pop-ups",
+   "Fix: Restore could accept any JSON file as a backup and wipe your setup. Backups are now checked properly and size-limited",
+   "Fix: confirming a pop-up that opened another window could close the new window straight away",
+   "Restoring a backup keeps this PC's OBS password and board choice"
+  ]
+ },
+ {
   "version": "1.5.1",
   "date": "2026-12-21",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.5.1.exe",
