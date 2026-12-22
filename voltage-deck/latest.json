@@ -1,6 +1,6 @@
 {
- "version": "1.7.3",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-1.7.3.exe",
- "sha256": "73573c2f8a0d7187ec3dcead77aa9ee440a96194e6abfecc6063e48e87246a07",
- "notes": "Voltage Deck 1.7.3\n- Security: a damaged or hostile profiles file could crash the app on Import. Imports are now checked and repaired first, and limited to 8 MB\n- Fix: Undo could put keys back on the wrong page after you deleted a profile or page\n- Fix: a settings file with no usable profiles reset all your settings; now only the profiles are rebuilt\n- Fix: importing past the 50-profile limit dropped profiles without saying so\n- Memory from a removed wallpaper is released"
+ "version": "2.0.0",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.0.0.exe",
+ "sha256": "4dfbcd35d13e9ef2eefeae428652ce354972ddb16b4e908af9b9b4fd3e23047e",
+ "notes": "Voltage Deck 2.0.0\n- Voltage firmware — the app's own firmware for the deck (RP2040 and RP2350), built in. One click in Set up deck installs, updates, or switches a CircuitPython deck over; no drive needed\n- Hold and double-tap: give any key a second and third action (needs Voltage firmware)\n- The deck remembers page 1 of your active profile and works as plain keys even when the app isn't running\n- Live key lights: OBS keys show when you're live, recording, muted, or a scene or source is on\n- Twitch actions (beta): make a clip, add a stream marker, run an ad, send a chat message. Sign-in is stored encrypted\n- Copy diagnostics in Settings → System for help requests (no passwords or keys included)\n- Settings: the OBS tab is now Streaming, with OBS and Twitch sections\n- If the app ever closes unexpectedly, the reason is saved to crash.txt in the settings folder (included in Copy diagnostics)\n- Wallpaper tip: if the app closes while you choose a wallpaper, click the picture once, click Open, then Save. We're still tracking this one down"
 }
