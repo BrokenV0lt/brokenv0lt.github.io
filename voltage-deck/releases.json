@@ -1,5 +1,18 @@
 [
  {
+  "version": "2.0.2",
+  "date": "2026-12-21",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.0.2.exe",
+  "sha256": "40b2ed8c6c9dbe3209ae93d871893f653049b160e864bfdb2107012e77de8b0f",
+  "notes": [
+   "Security: importing someone else's profiles now also warns about keys that post to your Twitch chat or run ads",
+   "Fix: while a file or color picker is open, deck presses and background updates wait until it closes instead of changing the window underneath it (a likely cause of the app closing while choosing a wallpaper)",
+   "Fix: the app could freeze for a few seconds while the Twitch sign-in renewed itself",
+   "Your custom app icon is put back on the shortcuts only after an install or update, so the desktop no longer redraws every time the app starts",
+   "Lighter on your PC: while no Voltage-firmware deck is plugged in, the app looks for one every 3 seconds instead of every second"
+  ]
+ },
+ {
   "version": "2.0.1",
   "date": "2026-12-21",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.0.1.exe",
