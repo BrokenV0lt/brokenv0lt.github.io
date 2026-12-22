@@ -1,6 +1,6 @@
 {
- "version": "2.0.2",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.0.2.exe",
- "sha256": "40b2ed8c6c9dbe3209ae93d871893f653049b160e864bfdb2107012e77de8b0f",
- "notes": "Voltage Deck 2.0.2\n- Security: importing someone else's profiles now also warns about keys that post to your Twitch chat or run ads\n- Fix: while a file or color picker is open, deck presses and background updates wait until it closes instead of changing the window underneath it (a likely cause of the app closing while choosing a wallpaper)\n- Fix: the app could freeze for a few seconds while the Twitch sign-in renewed itself\n- Your custom app icon is put back on the shortcuts only after an install or update, so the desktop no longer redraws every time the app starts\n- Lighter on your PC: while no Voltage-firmware deck is plugged in, the app looks for one every 3 seconds instead of every second"
+ "version": "2.1.0",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.1.0.exe",
+ "sha256": "7825bb647b1e334f88fdac38e47cdfed3b781d55defc89ed3d10782152c9f0a1",
+ "notes": "Voltage Deck 2.1.0\n- Step builder: multi-actions open in their own window as a list you read top to bottom. Add steps, add waits (0.1 s to 10 s), move and remove rows, and see how long the waits add up to\n- Sound board: pick a sound output (Settings → Streaming → Sounds, or per key), for example a virtual cable only your stream hears. WAV and MP3 play on any output\n- Sound board: \"Press again to stop\" per key, a new \"Stop all sounds\" action, and Page ··· → New sound board page turns up to 11 clips into keys at once\n- Share a profile: Profile ··· → Share this profile saves one .voltagedeck file, with its sound files if you like. Double-click a shared file (or More → Import profiles) to add it; you see every program, website and chat message its keys use before it's added\n- Shared files leave out your OBS password, Twitch sign-in and personal folder paths\n- New setup wizard (Voltage-Deck-Setup) for first installs, and the firmware can now be built with your own USB ID"
 }

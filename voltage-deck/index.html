@@ -24,7 +24,7 @@ h2{margin:44px 0 14px;font-size:15px;letter-spacing:.12em;text-transform:upperca
 <header><img src="icon.png" alt=""><div><h1>VOLTAGE DECK</h1>
 <p class="sub">The control app for the 12-key Voltage Deck. Every version is listed here, so use whichever you like.</p></div></header>
 <div class="cta"><a class="btn" id="dl" href="#">Download the latest</a>
-<span class="small">Windows 10/11 · double-click to install · it updates itself<br>If Windows says "protected your PC", click <b>More info → Run anyway</b>.</span></div>
+<span class="small">Windows 10/11 · a short setup, no admin needed · it updates itself<br>If Windows says "protected your PC", click <b>More info → Run anyway</b>.</span></div>
 <h2>Every update</h2>
 <div id="list"><p class="small">Loading…</p></div>
 <p class="small">Each download lists its SHA-256 checksum. The app checks it before installing an update.</p>
@@ -33,10 +33,10 @@ h2{margin:44px 0 14px;font-size:15px;letter-spacing:.12em;text-transform:upperca
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 fetch("releases.json").then(r=>r.json()).then(rs=>{
-  document.getElementById("dl").href=rs[0].url;
+  document.getElementById("dl").href=rs[0].setup||rs[0].url;
   document.getElementById("dl").textContent="Download Voltage Deck "+rs[0].version;
   document.getElementById("list").innerHTML=rs.map((r,i)=>`<div class="rel"><h3><div>Version ${esc(r.version)}${i==0?'<span class="tag">LATEST</span>':''}</div><span>${esc(r.date)}</span></h3>
 <ul>${r.notes.map(n=>`<li>${esc(n)}</li>`).join("")}</ul>
-<a href="${esc(r.url)}">Download ${esc(r.version)}</a><br><code>SHA-256 ${esc(r.sha256)}</code></div>`).join("");
+${r.setup?`<a href="${esc(r.setup)}">Setup ${esc(r.version)}</a> · `:''}<a href="${esc(r.url)}">App only ${esc(r.version)}</a><br><code>SHA-256 ${esc(r.sha256)}</code>${r.setupSha256?`<br><code>Setup SHA-256 ${esc(r.setupSha256)}</code>`:''}</div>`).join("");
 }).catch(()=>{document.getElementById("list").innerHTML='<p class="small">Couldn\'t load the list — refresh to try again.</p>'});
 </script></body></html>

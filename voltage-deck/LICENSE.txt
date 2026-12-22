@@ -3,7 +3,8 @@ MIT License
 Copyright (c) 2026 BrokenV0lt
 
 This license covers the Voltage Deck software: the Voltage Deck Windows app and the
-Voltage Deck firmware (CircuitPython code.py).
+Voltage Deck firmware (the Voltage firmware for RP2040/RP2350 boards and the
+CircuitPython code.py).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

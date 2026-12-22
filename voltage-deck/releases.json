@@ -1,5 +1,21 @@
 [
  {
+  "version": "2.1.0",
+  "date": "2026-12-21",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.1.0.exe",
+  "sha256": "7825bb647b1e334f88fdac38e47cdfed3b781d55defc89ed3d10782152c9f0a1",
+  "setup": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-Setup-2.1.0.exe",
+  "setupSha256": "b4461682c03d8d36aa707c50b885092b5d285ae07cc1b64f2ddaf1f09e0b6394",
+  "notes": [
+   "Step builder: multi-actions open in their own window as a list you read top to bottom. Add steps, add waits (0.1 s to 10 s), move and remove rows, and see how long the waits add up to",
+   "Sound board: pick a sound output (Settings → Streaming → Sounds, or per key), for example a virtual cable only your stream hears. WAV and MP3 play on any output",
+   "Sound board: \"Press again to stop\" per key, a new \"Stop all sounds\" action, and Page ··· → New sound board page turns up to 11 clips into keys at once",
+   "Share a profile: Profile ··· → Share this profile saves one .voltagedeck file, with its sound files if you like. Double-click a shared file (or More → Import profiles) to add it; you see every program, website and chat message its keys use before it's added",
+   "Shared files leave out your OBS password, Twitch sign-in and personal folder paths",
+   "New setup wizard (Voltage-Deck-Setup) for first installs, and the firmware can now be built with your own USB ID"
+  ]
+ },
+ {
   "version": "2.0.2",
   "date": "2026-12-21",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.0.2.exe",
