@@ -1,6 +1,6 @@
 {
- "version": "2.0.0",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.0.0.exe",
- "sha256": "4dfbcd35d13e9ef2eefeae428652ce354972ddb16b4e908af9b9b4fd3e23047e",
- "notes": "Voltage Deck 2.0.0\n- Voltage firmware — the app's own firmware for the deck (RP2040 and RP2350), built in. One click in Set up deck installs, updates, or switches a CircuitPython deck over; no drive needed\n- Hold and double-tap: give any key a second and third action (needs Voltage firmware)\n- The deck remembers page 1 of your active profile and works as plain keys even when the app isn't running\n- Live key lights: OBS keys show when you're live, recording, muted, or a scene or source is on\n- Twitch actions (beta): make a clip, add a stream marker, run an ad, send a chat message. Sign-in is stored encrypted\n- Copy diagnostics in Settings → System for help requests (no passwords or keys included)\n- Settings: the OBS tab is now Streaming, with OBS and Twitch sections\n- If the app ever closes unexpectedly, the reason is saved to crash.txt in the settings folder (included in Copy diagnostics)\n- Wallpaper tip: if the app closes while you choose a wallpaper, click the picture once, click Open, then Save. We're still tracking this one down"
+ "version": "2.0.1",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.0.1.exe",
+ "sha256": "376d79be793477b697f7f6b1cd1fce882dfa5ca5c2c5aac0b59d1e706877e6f7",
+ "notes": "Voltage Deck 2.0.1\n- Fix: a custom app icon (Settings → Appearance → App icon) went back to the yellow bolt on the taskbar, Start menu and desktop after an install or update. The app now puts your icon back every time it starts\n- A taskbar pin also gets your custom icon (Windows may need a moment, or a sign-out, to redraw it)"
 }
