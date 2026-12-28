@@ -1,6 +1,6 @@
 {
- "version": "2.4.0",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.4.0.exe",
- "sha256": "d1910e4cb06e0a1ae3dcc4ace11f9fd82c7706a0b303bc2660646b800d957a05",
- "notes": "Voltage Deck 2.4.0\n- New Remap tab: click a deck key, then click what it should be on a picture of a keyboard. Any key, Ctrl/Shift/Alt/Win with it, and volume keys. It stays down while you hold it, like a real keyboard\n- Smoother, rounder look: circles and corners no longer have jagged edges, text boxes and menus are rounded to match, and the wording is tidier\n- Fix: dragging a key onto another to swap them did nothing\n- Fix: the deck name was hard to read in light mode with a dark wallpaper\n- Voltage Screen (beta): support for a small wireless touch screen that shows your key names. Its colors can follow the app or be its own, and the app updates its software over Bluetooth. Off unless you turn it on in Settings → Deck → Screen"
+ "version": "2.4.1",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.4.1.exe",
+ "sha256": "57499fcf1f8bc526530e410a43db26f19616f023b90b7a27ae7471430a393f96",
+ "notes": "Voltage Deck 2.4.1\n- Voltage Screen (beta): fix for \"Connected\" flashing on the screen after a swipe, and keys no longer light up when a swipe starts. Update the screen in Settings → Deck → Screen (beta)"
 }

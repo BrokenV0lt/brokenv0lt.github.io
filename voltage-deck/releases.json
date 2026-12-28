@@ -1,5 +1,16 @@
 [
  {
+  "version": "2.4.1",
+  "date": "2026-12-27",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.4.1.exe",
+  "sha256": "57499fcf1f8bc526530e410a43db26f19616f023b90b7a27ae7471430a393f96",
+  "setup": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-Setup-2.4.1.exe",
+  "setupSha256": "582654f8c62141803d1dd47e543c7ac8a0db8fcecda37dd47fe8cb720047432a",
+  "notes": [
+   "Voltage Screen (beta): fix for \"Connected\" flashing on the screen after a swipe, and keys no longer light up when a swipe starts. Update the screen in Settings → Deck → Screen (beta)"
+  ]
+ },
+ {
   "version": "2.4.0",
   "date": "2026-12-27",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.4.0.exe",
