@@ -1,6 +1,6 @@
 {
- "version": "2.4.1",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.4.1.exe",
- "sha256": "57499fcf1f8bc526530e410a43db26f19616f023b90b7a27ae7471430a393f96",
- "notes": "Voltage Deck 2.4.1\n- Voltage Screen (beta): fix for \"Connected\" flashing on the screen after a swipe, and keys no longer light up when a swipe starts. Update the screen in Settings → Deck → Screen (beta)"
+ "version": "2.5.0",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.0.exe",
+ "sha256": "a126062480b84c1a34818a43efa0c1035f2c2e99cfcd4404c2fb8f1d6c68aa89",
+ "notes": "Voltage Deck 2.5.0\n- Voltage Screen (beta): works over a USB cable too, no Bluetooth needed. Plug it in and it connects by itself\n- Voltage Screen (beta): the app can install or update the screen's software over USB, in Settings → Deck → Screen (beta)"
 }

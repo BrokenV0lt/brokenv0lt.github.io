@@ -1,5 +1,17 @@
 [
  {
+  "version": "2.5.0",
+  "date": "2026-12-28",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.0.exe",
+  "sha256": "a126062480b84c1a34818a43efa0c1035f2c2e99cfcd4404c2fb8f1d6c68aa89",
+  "setup": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-Setup-2.5.0.exe",
+  "setupSha256": "5a7f2a3148da8afa99ea55a54c18d9e735234e4e0385c31cf4ad7f99770d3c4f",
+  "notes": [
+   "Voltage Screen (beta): works over a USB cable too, no Bluetooth needed. Plug it in and it connects by itself",
+   "Voltage Screen (beta): the app can install or update the screen's software over USB, in Settings → Deck → Screen (beta)"
+  ]
+ },
+ {
   "version": "2.4.1",
   "date": "2026-12-27",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.4.1.exe",
