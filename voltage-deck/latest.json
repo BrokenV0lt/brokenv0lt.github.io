@@ -1,6 +1,6 @@
 {
- "version": "2.3.0",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.3.0.exe",
- "sha256": "47d63f5dce1040aef4298d6699356ce4c776b3b2c67084c7348e93e09f664893",
- "notes": "Voltage Deck 2.3.0\n- MIDI (beta): the deck can be a MIDI controller. New action: MIDI note or control, and ready-made pages under Page ··· → New MIDI page (notes, drum pads, or buttons to link). Music software gets it even in the background. No driver needed\n- Voltage firmware 2.1 adds the MIDI port. Update in More → Set up deck. Everything else keeps working on 2.0\n- New action: Keyboard key (stays held). The deck key works like a key on a real keyboard: it stays down for as long as you hold it, and you can hold several at once. Good for playing notes in FL Studio and for games\n- New piano pages for FL Studio: Page ··· → New piano page. Pick one octave on all 12 keys, or 11 notes of C major with K12 going back to page 1. Turn on Typing keyboard to piano keyboard in FL Studio (Ctrl+T) to play\n- Keyboard keys on page 1 also work with the app closed (Voltage firmware)"
+ "version": "2.4.0",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.4.0.exe",
+ "sha256": "d1910e4cb06e0a1ae3dcc4ace11f9fd82c7706a0b303bc2660646b800d957a05",
+ "notes": "Voltage Deck 2.4.0\n- New Remap tab: click a deck key, then click what it should be on a picture of a keyboard. Any key, Ctrl/Shift/Alt/Win with it, and volume keys. It stays down while you hold it, like a real keyboard\n- Smoother, rounder look: circles and corners no longer have jagged edges, text boxes and menus are rounded to match, and the wording is tidier\n- Fix: dragging a key onto another to swap them did nothing\n- Fix: the deck name was hard to read in light mode with a dark wallpaper\n- Voltage Screen (beta): support for a small wireless touch screen that shows your key names. Its colors can follow the app or be its own, and the app updates its software over Bluetooth. Off unless you turn it on in Settings → Deck → Screen"
 }
