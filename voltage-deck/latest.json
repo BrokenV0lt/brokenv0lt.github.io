@@ -1,6 +1,6 @@
 {
- "version": "2.5.1",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.1.exe",
- "sha256": "8da2f81018e6ea862ef6f26d8b70e4730a39493b2263c1ab04a74e9d9d9f61ec",
- "notes": "Voltage Deck 2.5.1\n- Fix: a Hold or Double tap action wasn't kept unless you also clicked Save. Now OK saves it\n- Fix: renaming a profile broke the keys that switch to it. They now follow the new name\n- Fix: holding a key could count as a tap when the PC was busy\n- Voltage Screen (beta): hold and double-tap now work on the touch screen too. Update the screen in Settings → Deck → Screen (beta)"
+ "version": "2.5.2",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.2.exe",
+ "sha256": "c1b997ae9fa9e6373e9517380ebacd06616469a0983ddfe0f789bdca8243de3c",
+ "notes": "Voltage Deck 2.5.2\n- Voltage Screen (beta): screen updates now work like app updates. You get a badge at the top when one is ready, what's new, progress, and a version history in Settings → Deck → Screen updates\n- Fix: the app didn't offer the screen its newest software (0.6, with hold and double-tap)"
 }

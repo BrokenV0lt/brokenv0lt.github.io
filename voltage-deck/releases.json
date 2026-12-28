@@ -1,5 +1,17 @@
 [
  {
+  "version": "2.5.2",
+  "date": "2026-12-28",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.2.exe",
+  "sha256": "c1b997ae9fa9e6373e9517380ebacd06616469a0983ddfe0f789bdca8243de3c",
+  "setup": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-Setup-2.5.2.exe",
+  "setupSha256": "ddcb9e766db2e163b095c79dd2472b70db49c95f90c39f36d9fad1af5b627b48",
+  "notes": [
+   "Voltage Screen (beta): screen updates now work like app updates. You get a badge at the top when one is ready, what's new, progress, and a version history in Settings → Deck → Screen updates",
+   "Fix: the app didn't offer the screen its newest software (0.6, with hold and double-tap)"
+  ]
+ },
+ {
   "version": "2.5.1",
   "date": "2026-12-28",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.1.exe",
