@@ -1,6 +1,6 @@
 {
- "version": "2.5.0",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.0.exe",
- "sha256": "a126062480b84c1a34818a43efa0c1035f2c2e99cfcd4404c2fb8f1d6c68aa89",
- "notes": "Voltage Deck 2.5.0\n- Voltage Screen (beta): works over a USB cable too, no Bluetooth needed. Plug it in and it connects by itself\n- Voltage Screen (beta): the app can install or update the screen's software over USB, in Settings → Deck → Screen (beta)"
+ "version": "2.5.1",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.1.exe",
+ "sha256": "8da2f81018e6ea862ef6f26d8b70e4730a39493b2263c1ab04a74e9d9d9f61ec",
+ "notes": "Voltage Deck 2.5.1\n- Fix: a Hold or Double tap action wasn't kept unless you also clicked Save. Now OK saves it\n- Fix: renaming a profile broke the keys that switch to it. They now follow the new name\n- Fix: holding a key could count as a tap when the PC was busy\n- Voltage Screen (beta): hold and double-tap now work on the touch screen too. Update the screen in Settings → Deck → Screen (beta)"
 }
