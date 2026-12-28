@@ -1,6 +1,6 @@
 {
- "version": "2.1.3",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.1.3.exe",
- "sha256": "008424efa646d542d0251481a84faca9171cfe7b45ca9a304dd2bdce302079a2",
- "notes": "Voltage Deck 2.1.3\n- Fix: a key that switches pages could jump straight back when you let go. It happened when the same key on the new page had a Hold or Double-tap action. One press now counts once"
+ "version": "2.3.0",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.3.0.exe",
+ "sha256": "47d63f5dce1040aef4298d6699356ce4c776b3b2c67084c7348e93e09f664893",
+ "notes": "Voltage Deck 2.3.0\n- MIDI (beta): the deck can be a MIDI controller. New action: MIDI note or control, and ready-made pages under Page ··· → New MIDI page (notes, drum pads, or buttons to link). Music software gets it even in the background. No driver needed\n- Voltage firmware 2.1 adds the MIDI port. Update in More → Set up deck. Everything else keeps working on 2.0\n- New action: Keyboard key (stays held). The deck key works like a key on a real keyboard: it stays down for as long as you hold it, and you can hold several at once. Good for playing notes in FL Studio and for games\n- New piano pages for FL Studio: Page ··· → New piano page. Pick one octave on all 12 keys, or 11 notes of C major with K12 going back to page 1. Turn on Typing keyboard to piano keyboard in FL Studio (Ctrl+T) to play\n- Keyboard keys on page 1 also work with the app closed (Voltage firmware)"
 }
