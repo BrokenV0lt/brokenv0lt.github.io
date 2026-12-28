@@ -1,5 +1,16 @@
 [
  {
+  "version": "2.1.3",
+  "date": "2026-12-27",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.1.3.exe",
+  "sha256": "008424efa646d542d0251481a84faca9171cfe7b45ca9a304dd2bdce302079a2",
+  "setup": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-Setup-2.1.3.exe",
+  "setupSha256": "8fedd651e538eee52774dcbb4c5c7fb1c67357d9bfac69532741b9755e8d288f",
+  "notes": [
+   "Fix: a key that switches pages could jump straight back when you let go. It happened when the same key on the new page had a Hold or Double-tap action. One press now counts once"
+  ]
+ },
+ {
   "version": "2.1.2",
   "date": "2026-12-27",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.1.2.exe",
