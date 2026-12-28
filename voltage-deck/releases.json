@@ -1,5 +1,18 @@
 [
  {
+  "version": "2.1.2",
+  "date": "2026-12-27",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.1.2.exe",
+  "sha256": "a0fd52a47586689586ed8ffe2647b0597f8969d01159727bfa6be21168d9f0a2",
+  "setup": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-Setup-2.1.2.exe",
+  "setupSha256": "7d31ccb2bc0ea14c79044e6dec329a442398a985eb6f47fe93ddfbb3fea241c6",
+  "notes": [
+   "Volume keys now follow your sound output. With a SteelSeries Arctis Nova Pro Wireless they turn the headset itself, like its dial. With any other output they turn the Windows volume",
+   "Fix: on other headsets that hold Windows at 100%, Volume up and Volume down did nothing. They now turn your running apps up and down together",
+   "The app shows what it's turning, and the new level, each time you press a volume key"
+  ]
+ },
+ {
   "version": "2.1.0",
   "date": "2026-12-21",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.1.0.exe",

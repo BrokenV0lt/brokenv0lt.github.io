@@ -1,6 +1,6 @@
 {
- "version": "2.1.0",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.1.0.exe",
- "sha256": "7825bb647b1e334f88fdac38e47cdfed3b781d55defc89ed3d10782152c9f0a1",
- "notes": "Voltage Deck 2.1.0\n- Step builder: multi-actions open in their own window as a list you read top to bottom. Add steps, add waits (0.1 s to 10 s), move and remove rows, and see how long the waits add up to\n- Sound board: pick a sound output (Settings → Streaming → Sounds, or per key), for example a virtual cable only your stream hears. WAV and MP3 play on any output\n- Sound board: \"Press again to stop\" per key, a new \"Stop all sounds\" action, and Page ··· → New sound board page turns up to 11 clips into keys at once\n- Share a profile: Profile ··· → Share this profile saves one .voltagedeck file, with its sound files if you like. Double-click a shared file (or More → Import profiles) to add it; you see every program, website and chat message its keys use before it's added\n- Shared files leave out your OBS password, Twitch sign-in and personal folder paths\n- New setup wizard (Voltage-Deck-Setup) for first installs, and the firmware can now be built with your own USB ID"
+ "version": "2.1.2",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.1.2.exe",
+ "sha256": "a0fd52a47586689586ed8ffe2647b0597f8969d01159727bfa6be21168d9f0a2",
+ "notes": "Voltage Deck 2.1.2\n- Volume keys now follow your sound output. With a SteelSeries Arctis Nova Pro Wireless they turn the headset itself, like its dial. With any other output they turn the Windows volume\n- Fix: on other headsets that hold Windows at 100%, Volume up and Volume down did nothing. They now turn your running apps up and down together\n- The app shows what it's turning, and the new level, each time you press a volume key"
 }
