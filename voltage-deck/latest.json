@@ -1,6 +1,6 @@
 {
- "version": "2.5.2",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.2.exe",
- "sha256": "c1b997ae9fa9e6373e9517380ebacd06616469a0983ddfe0f789bdca8243de3c",
- "notes": "Voltage Deck 2.5.2\n- Voltage Screen (beta): screen updates now work like app updates. You get a badge at the top when one is ready, what's new, progress, and a version history in Settings → Deck → Screen updates\n- Fix: the app didn't offer the screen its newest software (0.6, with hold and double-tap)"
+ "version": "2.5.3",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.3.exe",
+ "sha256": "4c72fad5a53587e0eaef8522584ffce3578adeadfdcefb7972f6aacd513bad28",
+ "notes": "Voltage Deck 2.5.3\n- Voltage Screen (beta): change profiles on the screen. Swipe past the last page to see all your profiles, then tap one\n- Voltage Screen (beta): the app now finds the screen by itself on a new PC. Pair it or plug it in, and it turns on. Before, you had to switch it on in Settings first, and the screen kept saying \"Open Voltage Deck\"\n- The app no longer keeps searching for a screen. It looks when it starts and when Windows says something was plugged in or paired"
 }

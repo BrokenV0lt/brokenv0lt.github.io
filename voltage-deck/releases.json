@@ -1,5 +1,18 @@
 [
  {
+  "version": "2.5.3",
+  "date": "2026-12-30",
+  "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.3.exe",
+  "sha256": "4c72fad5a53587e0eaef8522584ffce3578adeadfdcefb7972f6aacd513bad28",
+  "setup": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-Setup-2.5.3.exe",
+  "setupSha256": "1170da13750369112f71e2ca5b965512b785473cadb56648368a073f40dde813",
+  "notes": [
+   "Voltage Screen (beta): change profiles on the screen. Swipe past the last page to see all your profiles, then tap one",
+   "Voltage Screen (beta): the app now finds the screen by itself on a new PC. Pair it or plug it in, and it turns on. Before, you had to switch it on in Settings first, and the screen kept saying \"Open Voltage Deck\"",
+   "The app no longer keeps searching for a screen. It looks when it starts and when Windows says something was plugged in or paired"
+  ]
+ },
+ {
   "version": "2.5.2",
   "date": "2026-12-28",
   "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.2.exe",
