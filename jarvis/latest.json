@@ -1,0 +1,12 @@
+{
+ "version": "2.0.0",
+ "notes": "Jarvis 2.0.0\n- New holographic look, with a ring that moves when Jarvis listens, thinks and speaks\n- 9 themes, your own colors, 10 fonts and text size\n- Talk to Jarvis and hear him answer, with 8 voices\n- Web search, with links to the pages he used\n- Research: reads many pages and writes a report, using Odysseus\n- Open your Odysseus workspace from the side menu, already signed in\n- Save an answer to your Odysseus notes\n- Updates from inside the app",
+ "server": {
+  "url": "https://brokenv0lt.github.io/jarvis/jarvis-server-2.0.0.tar.gz",
+  "sha256": "7202001c0c09b91759b21f614539290351c7803792c311efdcc8bede4ccf6156"
+ },
+ "windows": {
+  "url": "https://brokenv0lt.github.io/jarvis/Jarvis-Setup-2.0.0.exe",
+  "sha256": "1fee533c5c784f47115bf81ecb11b4e5b8820ecb903a6e0f0f6d93b848e565b9"
+ }
+}
