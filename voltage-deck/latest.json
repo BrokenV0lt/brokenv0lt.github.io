@@ -1,6 +1,6 @@
 {
- "version": "2.5.3",
- "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.5.3.exe",
- "sha256": "4c72fad5a53587e0eaef8522584ffce3578adeadfdcefb7972f6aacd513bad28",
- "notes": "Voltage Deck 2.5.3\n- Voltage Screen (beta): change profiles on the screen. Swipe past the last page to see all your profiles, then tap one\n- Voltage Screen (beta): the app now finds the screen by itself on a new PC. Pair it or plug it in, and it turns on. Before, you had to switch it on in Settings first, and the screen kept saying \"Open Voltage Deck\"\n- The app no longer keeps searching for a screen. It looks when it starts and when Windows says something was plugged in or paired"
+ "version": "2.6.0",
+ "url": "https://brokenv0lt.github.io/voltage-deck/Voltage-Deck-2.6.0.exe",
+ "sha256": "66f0dc22752450724b85e9d885723f5a270501c7ad5e586e2ae9cacc477ac1ae",
+ "notes": "Voltage Deck 2.6.0\n- Jarvis: new key action for the Jarvis app. Talk to him, ask about your screen, hear your briefing, turn his microphone on or off, or send him a question or command of your own\n- Jarvis: ready-made page under Page ··· → New Jarvis page. Both only show up when Jarvis is installed on the PC\n- Jarvis can press your deck keys too. Say \"Hey Jarvis, switch to my starting soon scene\" and he runs the key with that name (needs Jarvis 2.1)\n- Built with the earlier build tools again, because Microsoft Defender flagged the 2.5.3 installer on one PC"
 }
